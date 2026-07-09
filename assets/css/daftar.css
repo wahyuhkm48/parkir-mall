@@ -1,0 +1,122 @@
+/* Reset dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Font utama */
+body {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #6e7f8d, #1c313a);  /* Gradien biru tua untuk kesan modern */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Kontainer registrasi */
+.register-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    width: 400px;
+    text-align: center;
+    transform: scale(1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.register-container:hover {
+    transform: scale(1.05); /* Efek saat hover, kontainer akan sedikit membesar */
+}
+
+/* Heading */
+.register-container h2 {
+    margin-bottom: 30px;
+    font-size: 28px;
+    color: #2c3e50;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Formulir */
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 16px;
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    color: #333;
+    background: #f9f9f9;
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus {
+    border-color: #4caf50; /* Fokus dengan warna hijau yang lebih segar */
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(76, 175, 80, 0.3);
+}
+
+/* Tombol */
+.btn {
+    background-color: #4caf50;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.btn:hover {
+    background-color: #45a049; /* Efek saat hover, tombol akan sedikit lebih gelap */
+}
+
+/* Link */
+.register-container a {
+    color: #4caf50;
+    text-decoration: none;
+    font-size: 14px;
+    display: inline-block;
+    margin-top: 10px;
+    transition: color 0.3s ease;
+}
+
+.register-container a:hover {
+    color: #2e7d32; /* Efek saat hover, warna link akan lebih gelap */
+}
+
+/* Tambahkan animasi untuk kontainer */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.register-container {
+    animation: fadeIn 0.6s ease-in-out;
+}

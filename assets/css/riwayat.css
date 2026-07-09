@@ -1,0 +1,169 @@
+/* Reset dasar untuk konsistensi */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Styling dasar body dengan latar belakang gradasi dan font modern */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(120deg, #a1c4fd, #c2e9fb); /* Latar belakang gradasi biru muda */
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 50px 0;
+}
+
+/* Kontainer utama dengan padding, bayangan, border-radius, dan latar belakang warna cerah */
+.main-container {
+    max-width: 900px;
+    width: 100%;
+    background: #ffffff; /* Latar belakang putih untuk kontainer utama */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efek hover pada kontainer untuk efek dinamis */
+.main-container:hover {
+    transform: translateY(-5px); /* Kontainer terangkat */
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2); /* Bayangan lebih dalam */
+}
+
+/* Header dengan teks lebih besar dan tegas serta latar belakang warna menarik */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    background-color: #4caf50; /* Latar belakang header hijau cerah */
+    padding: 20px;
+    border-radius: 8px;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Desain tabel dengan warna cerah dan bayangan */
+.table-container {
+    margin-top: 20px;
+    background-color: #ffffff; /* Latar belakang putih untuk tabel */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 16px;
+    text-align: left;
+}
+
+table th, table td {
+    padding: 14px;
+    border: 1px solid #ddd;
+}
+
+table th {
+    background-color: #007bff; /* Warna biru terang untuk header tabel */
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+table tr:nth-child(even) {
+    background-color: #f8f9fa; /* Latar belakang terang untuk baris genap */
+}
+
+table tr:hover {
+    background-color: #f1f1f1; /* Efek hover untuk baris */
+}
+
+table td {
+    color: #333;
+    font-weight: 300;
+}
+
+/* Tombol dengan desain modern dan hover yang dinamis */
+button {
+    display: inline-block;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    margin-top: 20px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #388e3c; /* Warna lebih gelap saat hover */
+    transform: translateY(-3px); /* Efek terangkat */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Bayangan lebih dalam */
+}
+
+button#clearHistory {
+    background-color: #e74c3c;
+    margin-left: 15px;
+}
+
+button#clearHistory:hover {
+    background-color: #c0392b;
+}
+
+/* Styling untuk dropdown sortir */
+.sort-options {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.sort-options label {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.sort-options select {
+    padding: 8px 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background-color: #f8f9fa;
+    transition: border-color 0.3s ease;
+}
+
+.sort-options select:focus {
+    border-color: #4caf50;
+    outline: none;
+}
+
+/* Responsif untuk perangkat mobile */
+@media (max-width: 768px) {
+    .main-container {
+        padding: 20px;
+    }
+
+    table th, table td {
+        padding: 12px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PARKIR MALL</title>
+    <link rel="stylesheet" href="assets/css/utama.css">
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome/css/font-awesome.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="main-container">
+        <!-- Greeting Section -->
+        <div class="user-greeting">
+            <p>WELCOME TO <span id="username">akun pengguna</span></p>
+        </div>
+
+        <header>
+            <h1>Parkir Mall</h1>
+            <p class="subtitle">Manajemen parkir yang mudah dan efisien</p>
+
+            <!-- Logout Button -->
+            <button id="logoutBtn" class="logout-button">
+                <i class="fa fa-sign-out"></i> Logout
+            </button>
+        </header>
+        
+        <div class="content-container">
+            <!-- Add Vehicle Form -->
+            <div class="form-container" id="addVehicleSection">
+                <h2><i class="fa fa-car"></i> Tambah Kendaraan</h2>
+                <form id="addVehicleForm">
+                    <label for="platNomor">Plat Nomor:</label>
+                    <input type="text" id="platNomor" required placeholder="Masukkan Plat Nomor">
+                    <label for="jenisKendaraan">Jenis Kendaraan:</label>
+                    <select id="jenisKendaraan" required>
+                        <option value="mobil">Mobil</option>
+                        <option value="motor">Motor</option>
+                    </select>
+                    <button type="submit"><i class="fa fa-plus"></i> Tambah Kendaraan</button>
+                </form>
+            </div>
+
+            <!-- Exit Vehicle Form -->
+            <div class="form-container" id="exitVehicleSection">
+                <h2><i class="fa fa-sign-out"></i> Keluarkan Kendaraan</h2>
+                <form id="exitVehicleForm">
+                    <label for="platNomorKeluar">Plat Nomor:</label>
+                    <input type="text" id="platNomorKeluar" required placeholder="Masukkan Plat Nomor">
+                    <label for="jenisKendaraanKeluar">Jenis Kendaraan:</label>
+                    <select id="jenisKendaraanKeluar" required>
+                        <option value="mobil">Mobil</option>
+                        <option value="motor">Motor</option>
+                    </select>
+                    <button type="submit"><i class="fa fa-search"></i> Tampilkan Biaya Parkir</button>
+                </form>
+            </div>
+
+            <div id="result"></div>
+
+            <!-- Payment Section -->
+            <div id="paymentSection" class="hidden">
+                <h2><i class="fa fa-money"></i> Bayar Kendaraan</h2>
+                <form id="paymentForm">
+                    <label for="uangDiterima">Uang yang diterima (Rp):</label>
+                    <input type="number" id="uangDiterima" required placeholder="Masukkan jumlah uang">
+                    <button type="submit"><i class="fa fa-check"></i> Bayar</button>
+                </form>
+            </div>
+            
+            <!-- Riwayat Kendaraan -->
+            <div class="button-container">
+                <button id="viewHistory" class="toggle-button"><i class="fa fa-history"></i> Riwayat Kendaraan</button>
+            </div>
+
+            <!-- Toggle Parked Vehicles -->
+            <div class="button-container">
+                <button id="toggleParkedVehicles" class="toggle-button"><i class="fa fa-eye"></i> Tampilkan Kendaraan yang Diparkir</button>
+            </div>
+            
+        </div>
+    </div>
+
+    <script src="assets/js/utama.js"></script>
+</body>
+</html>

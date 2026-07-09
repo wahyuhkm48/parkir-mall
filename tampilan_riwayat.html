@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PARKIR MALL</title>
+    <link rel="stylesheet" href="assets/css/riwayat.css">
+</head>
+<body>
+    <div class="main-container">
+        <header>
+            <h1>Riwayat Kendaraan</h1>
+        </header>
+
+        <!-- Menambahkan Dropdown untuk Sortir -->
+        <div class="sort-options">
+            <label for="sortPlatNomor">Sortir berdasarkan Plat Nomor Awal:</label>
+            <select id="sortPlatNomor">
+                <option value="">Pilih</option>
+                <option value="asc">A-Z</option>
+                <option value="desc">Z-A</option>
+            </select>
+
+            <label for="sortBiaya">Sortir berdasarkan Biaya:</label>
+            <select id="sortBiaya">
+                <option value="">Pilih</option>
+                <option value="asc">Termurah ke Termahal</option>
+                <option value="desc">Termahal ke Termurah</option>
+            </select>
+        </div>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Plat Nomor</th>
+                        <th>Jenis Kendaraan</th>
+                        <th>Waktu Masuk</th>
+                        <th>Waktu Keluar</th>
+                        <th>Biaya Parkir</th>
+                    </tr>
+                </thead>
+                <tbody id="historyTableBody"></tbody>
+            </table>
+        </div>
+
+        <button id="clearHistory">Hapus Riwayat</button>
+        <button id="resetSort">Kembali ke Data Awal</button>
+        <button onclick="window.location.href='tampilan_utama.html'">Kembali</button>
+    </div>
+
+    <script src="assets/js/riwayat.js"></script>
+</body>
+</html>

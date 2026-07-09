@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PARKIR MALL</title>
+    <link rel="stylesheet" href="assets/css/utama.css">
+</head>
+<body>
+    <div class="main-container">
+        <header>
+            <h1>Kendaraan yang Terparkir</h1>
+        </header>
+
+        <div>
+            <form id="searchForm">
+                <input type="text" id="searchInput" placeholder="Cari berdasarkan plat nomor" />
+                <button type="submit">Cari</button>
+            </form>
+        </div>
+        
+        <div id="parkedVehiclesList"></div>
+
+        <!-- Tombol navigasi yang akan ditampilkan setelah pencarian -->
+        <div id="navigationButtons" class="hidden">
+            <button id="backToAllButtonInSearch">Kembali ke Tampilan Semula</button>
+            <button onclick="window.location.href='tampilan_utama.html'">Kembali ke Halaman Utama</button>
+        </div>
+    </div>
+
+    <script src="assets/js/terparkir.js"></script>
+</body>
+</html>
