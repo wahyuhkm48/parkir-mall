@@ -5,6 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PARKIR MALL</title>
     <link rel="stylesheet" href="assets/css/utama.css">
+    <style>
+        .main-nav { text-align: center; padding: 8px 0; }
+        .main-nav a { color: #4facfe; font-weight: 600; text-decoration: none; font-size: 14px; }
+        .main-nav a:hover { text-decoration: underline; }
+        aside.info-aside { text-align: center; margin-top: 25px; }
+        aside.info-aside img { max-width: 160px; border-radius: 10px; }
+        footer.main-footer { text-align: center; padding-top: 15px; margin-top: 25px; font-size: 12px; color: #999; border-top: 1px solid #eee; }
+    </style>
 </head>
 <body>
     <div class="main-container">
@@ -12,20 +20,37 @@
             <h1>Kendaraan yang Terparkir</h1>
         </header>
 
-        <div>
-            <form id="searchForm">
-                <input type="text" id="searchInput" placeholder="Cari berdasarkan plat nomor" />
-                <button type="submit">Cari</button>
-            </form>
-        </div>
-        
-        <div id="parkedVehiclesList"></div>
+        <nav class="main-nav">
+            <a href="https://www.dicoding.com/users/wahyu_nur_hakimv7lp/academies" target="_blank" rel="noopener noreferrer">Profil Dicoding Saya</a>
+        </nav>
 
-        <!-- Tombol navigasi yang akan ditampilkan setelah pencarian -->
-        <div id="navigationButtons" class="hidden">
-            <button id="backToAllButtonInSearch">Kembali ke Tampilan Semula</button>
-            <button onclick="window.location.href='tampilan_utama.html'">Kembali ke Halaman Utama</button>
-        </div>
+        <main>
+            <article>
+                <div>
+                    <form id="searchForm">
+                        <input type="text" id="searchInput" placeholder="Cari berdasarkan plat nomor" />
+                        <button type="submit">Cari</button>
+                    </form>
+                </div>
+                
+                <div id="parkedVehiclesList"></div>
+
+                <!-- Tombol navigasi yang akan ditampilkan setelah pencarian -->
+                <div id="navigationButtons" class="hidden">
+                    <button id="backToAllButtonInSearch">Kembali ke Tampilan Semula</button>
+                    <button onclick="window.location.href='tampilan_utama.html'">Kembali ke Halaman Utama</button>
+                </div>
+            </article>
+
+            <aside class="info-aside">
+                <img src="assets/img/foto3.jpg" alt="Ilustrasi mobil di area parkir" width="160" height="96">
+                <p style="font-size:12px;color:#999;margin-top:6px;">Parkir Mall</p>
+            </aside>
+        </main>
+
+        <footer class="main-footer">
+            <p>&copy; 2026 Parkir Mall — Wahyu Nur Hakim</p>
+        </footer>
     </div>
 
     <script src="assets/js/terparkir.js"></script>

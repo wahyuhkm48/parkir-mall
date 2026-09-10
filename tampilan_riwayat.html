@@ -5,49 +5,73 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PARKIR MALL</title>
     <link rel="stylesheet" href="assets/css/riwayat.css">
+    <style>
+        .main-nav { text-align: center; padding: 8px 0; }
+        .main-nav a { color: #ffffff; font-weight: 600; text-decoration: none; font-size: 14px; }
+        .main-nav a:hover { text-decoration: underline; }
+        aside.info-aside { text-align: center; margin-top: 25px; }
+        aside.info-aside img { max-width: 160px; border-radius: 10px; }
+        footer.main-footer { text-align: center; padding-top: 15px; margin-top: 25px; font-size: 12px; color: #999; border-top: 1px solid #eee; }
+    </style>
 </head>
 <body>
     <div class="main-container">
         <header>
             <h1>Riwayat Kendaraan</h1>
+            <nav class="main-nav">
+                <a href="https://www.dicoding.com/users/wahyu_nur_hakimv7lp/academies" target="_blank" rel="noopener noreferrer">Profil Dicoding Saya</a>
+            </nav>
         </header>
 
-        <!-- Menambahkan Dropdown untuk Sortir -->
-        <div class="sort-options">
-            <label for="sortPlatNomor">Sortir berdasarkan Plat Nomor Awal:</label>
-            <select id="sortPlatNomor">
-                <option value="">Pilih</option>
-                <option value="asc">A-Z</option>
-                <option value="desc">Z-A</option>
-            </select>
+        <main>
+            <article>
+                <!-- Menambahkan Dropdown untuk Sortir -->
+                <div class="sort-options">
+                    <label for="sortPlatNomor">Sortir berdasarkan Plat Nomor Awal:</label>
+                    <select id="sortPlatNomor">
+                        <option value="">Pilih</option>
+                        <option value="asc">A-Z</option>
+                        <option value="desc">Z-A</option>
+                    </select>
 
-            <label for="sortBiaya">Sortir berdasarkan Biaya:</label>
-            <select id="sortBiaya">
-                <option value="">Pilih</option>
-                <option value="asc">Termurah ke Termahal</option>
-                <option value="desc">Termahal ke Termurah</option>
-            </select>
-        </div>
+                    <label for="sortBiaya">Sortir berdasarkan Biaya:</label>
+                    <select id="sortBiaya">
+                        <option value="">Pilih</option>
+                        <option value="asc">Termurah ke Termahal</option>
+                        <option value="desc">Termahal ke Termurah</option>
+                    </select>
+                </div>
 
-        <div class="table-container">
-            <table>
-                <thead>
-                    <tr>
-                        <th>No</th>
-                        <th>Plat Nomor</th>
-                        <th>Jenis Kendaraan</th>
-                        <th>Waktu Masuk</th>
-                        <th>Waktu Keluar</th>
-                        <th>Biaya Parkir</th>
-                    </tr>
-                </thead>
-                <tbody id="historyTableBody"></tbody>
-            </table>
-        </div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>No</th>
+                                <th>Plat Nomor</th>
+                                <th>Jenis Kendaraan</th>
+                                <th>Waktu Masuk</th>
+                                <th>Waktu Keluar</th>
+                                <th>Biaya Parkir</th>
+                            </tr>
+                        </thead>
+                        <tbody id="historyTableBody"></tbody>
+                    </table>
+                </div>
 
-        <button id="clearHistory">Hapus Riwayat</button>
-        <button id="resetSort">Kembali ke Data Awal</button>
-        <button onclick="window.location.href='tampilan_utama.html'">Kembali</button>
+                <button id="clearHistory">Hapus Riwayat</button>
+                <button id="resetSort">Kembali ke Data Awal</button>
+                <button onclick="window.location.href='tampilan_utama.html'">Kembali</button>
+            </article>
+
+            <aside class="info-aside">
+                <img src="assets/img/foto3.jpg" alt="Ilustrasi mobil di area parkir" width="160" height="96">
+                <p style="font-size:12px;color:#999;margin-top:6px;">Parkir Mall</p>
+            </aside>
+        </main>
+
+        <footer class="main-footer">
+            <p>&copy; 2026 Parkir Mall — Wahyu Nur Hakim</p>
+        </footer>
     </div>
 
     <script src="assets/js/riwayat.js"></script>

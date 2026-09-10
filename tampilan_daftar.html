@@ -5,22 +5,50 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PARKIR MALL</title>
     <link rel="stylesheet" href="assets/css/daftar.css">
+    <style>
+        .main-nav { text-align: center; padding: 10px 0; margin-bottom: 5px; }
+        .main-nav a { color: #4caf50; font-weight: 600; text-decoration: none; font-size: 14px; }
+        .main-nav a:hover { text-decoration: underline; }
+        aside.info-aside { text-align: center; margin: 15px 0; }
+        aside.info-aside img { max-width: 160px; border-radius: 10px; }
+        footer.main-footer { text-align: center; padding-top: 12px; margin-top: 15px; font-size: 12px; color: #999; border-top: 1px solid #eee; }
+    </style>
 </head>
 <body>
     <div class="register-container">
-        <h2>Daftar</h2>
-        <form action="" method="POST">
-            <div class="form-group">
-                <label for="username">Username (Harus Kapital)</label>
-                <input type="text" id="username" name="username" placeholder="Masukkan username (KAPITAL)" required>
-            </div>
-            <div class="form-group">
-                <label for="password">Password (Tanggal Lahir, DDMMYYYY)</label>
-                <input type="password" id="password" name="password" placeholder="Masukkan tanggal lahir (DDMMYYYY)" required>
-            </div>
-            <button type="submit" class="btn">Daftar</button>
-        </form>
-        <p class="login-link">Sudah punya akun? <a href="tampilan_login.html">Login di sini</a></p>
+        <nav class="main-nav">
+            <a href="https://www.dicoding.com/users/wahyu_nur_hakimv7lp/academies" target="_blank" rel="noopener noreferrer">Profil Dicoding Saya</a>
+        </nav>
+
+        <header>
+            <h2>Daftar</h2>
+        </header>
+
+        <main>
+            <article>
+                <form action="" method="POST">
+                    <div class="form-group">
+                        <label for="username">Username (Harus Kapital)</label>
+                        <input type="text" id="username" name="username" placeholder="Masukkan username (KAPITAL)" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password (Tanggal Lahir, DDMMYYYY)</label>
+                        <input type="password" id="password" name="password" placeholder="Masukkan tanggal lahir (DDMMYYYY)" required>
+                    </div>
+                    <button type="submit" class="btn">Daftar</button>
+                </form>
+                <p class="login-link">Sudah punya akun? <a href="tampilan_login.html">Login di sini</a></p>
+            </article>
+
+            <aside class="info-aside">
+                <img src="assets/img/foto.jpg" alt="Ilustrasi mobil di area parkir" width="160" height="96">
+                <p style="font-size:12px;color:#999;margin-top:6px;">Parkir Mall</p>
+            </aside>
+        </main>
+
+        <footer class="main-footer">
+            <p>&copy; 2026 Parkir Mall — Wahyu Nur Hakim</p>
+        </footer>
     </div>
 
     <script src="assets/js/daftar.js"></script>
