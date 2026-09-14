@@ -34,6 +34,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
         alert("Registrasi berhasil! Silakan login.");
         form.reset(); // Reset form setelah registrasi berhasil
-        window.location.href = "tampilan_login.html"; // Redirect ke halaman login
+        window.location.href = "index.html"; // Redirect ke halaman login
     });
 });

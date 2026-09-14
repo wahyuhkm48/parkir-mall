@@ -26,6 +26,6 @@ document.addEventListener("DOMContentLoaded", () => {
     // Tambahkan event listener untuk tombol kembali ke login
     const backToLoginButton = document.getElementById("backToLogin");
     backToLoginButton.addEventListener("click", () => {
-        window.location.href = "tampilan_login.html"; // Redirect ke halaman login
+        window.location.href = "index.html"; // Redirect ke halaman login
     });
 });

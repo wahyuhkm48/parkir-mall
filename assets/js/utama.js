@@ -21,7 +21,7 @@ document.addEventListener("DOMContentLoaded", () => {
         console.log("Data loggedInUser setelah logout:", localStorage.getItem("loggedInUser"));
 
         // Arahkan pengguna ke halaman login setelah logout
-        window.location.href = "tampilan_login.html";
+        window.location.href = "index.html";
     });
 
     const addVehicleForm = document.getElementById("addVehicleForm");
